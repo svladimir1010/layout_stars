@@ -1,0 +1,1 @@
+{"mappings":"ACCA","sources":["index.d15fc2b1.css","src/style.css"],"sourcesContent":["body {\n  margin: 0;\n  font-family: Inter, sans-serif;\n}\n/*# sourceMappingURL=index.d15fc2b1.css.map */\n","/* add styles here */\nbody {\n  margin: 0;\n  font-family: Inter, sans-serif;\n}\n"],"names":[],"version":3,"file":"index.d15fc2b1.css.map"}
